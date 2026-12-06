@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 1 - Rellena tu CV</title>
+    <meta
+      name="description"
+      content="Primer ejercicio de formularios: Rellena tu CV."
+    />
+  </head>
+  <body>
+    <h1>Rellena tu CV</h1>
+    <form action="#" method="post" enctype="multipart/form-data">
+      <p>
+        <label for="nombre">Nombre</label>
+        <input
+          type="text"
+          name="nombre"
+          id="nombre"
+          required
+          autocomplete="given-name"
+        />
+      </p>
+      <p>
+        <label for="apellidos">Apellidos</label>
+        <input
+          type="text"
+          name="apellidos"
+          id="apellidos"
+          size="40"
+          autocomplete="family-name"
+        />
+      </p>
+      <p>
+        <label for="clave">Contraseña</label>
+        <input type="password" name="clave" id="clave" required />
+      </p>
+      <p>
+        <label for="dni">DNI</label>
+        <input
+          type="text"
+          name="dni"
+          id="dni"
+          size="9"
+          maxlength="9"
+          pattern="[0-9]{8}[A-Z]"
+          required
+        />
+      </p>
+      <p>
+        <label for="foto">Incluir mi foto</label>
+        <input type="file" name="foto" id="foto" />
+      </p>
+      <p>
+        <input type="submit" value="Guardar cambios" />
+        <input type="reset" value="Borrar los datos introducidos" />
+      </p>
+    </form>
+  </body>
+</html>

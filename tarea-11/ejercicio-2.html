@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 2 - formulario</title>
+    <meta name="description" content="Ejemplo de etiqueta fieldset y legend." />
+  </head>
+  <body>
+    <h1>Formulario estructurado</h1>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Datos personales</legend>
+        <p>
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            name="nombre"
+            id="nombre"
+            required
+            autocomplete="given-name"
+          />
+        </p>
+        <p>
+          <label for="apellidos">Apellidos</label>
+          <input
+            type="text"
+            name="apellidos"
+            id="apellidos"
+            required
+            autocomplete="family-name"
+          />
+        </p>
+        <p>
+          <label for="dni">DNI</label>
+          <input
+            type="text"
+            name="dni"
+            pattern="[0-9]{8}[A-Z]"
+            title="8 números y una letra mayúscula"
+            id="dni"
+            required
+            size="9"
+            maxlength="9"
+          />
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Datos de conexión</legend>
+        <p>
+          <label for="usuario">Nombre de usuario</label>
+          <input
+            type="text"
+            name="usuario"
+            id="usuario"
+            required
+            autocomplete="username"
+          />
+        </p>
+        <p>
+          <label for="clave">Contraseña</label>
+          <input
+            type="password"
+            name="clave"
+            id="clave"
+            required
+            autocomplete="new-password"
+            minlength="8"
+          />
+        </p>
+        <p>
+          <label for="comprobar-clave">Repite la contraseña</label>
+          <input
+            type="password"
+            name="comprobar-clave"
+            id="comprobar-clave"
+            required
+            autocomplete="new-password"
+            minlength="8"
+          />
+        </p>
+      </fieldset>
+      <p>
+        <input type="submit" value="Enviar" />
+        <input type="reset" value="Borrar los datos introducidos" />
+      </p>
+    </form>
+  </body>
+</html>
