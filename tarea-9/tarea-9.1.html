@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tabla 9.1 - horario</title>
+    <meta name="description" content="Ejercicio de tablas complejas." />
+  </head>
+  <body>
+    <h1>Máster full stack</h1>
+    <table border="1">
+      <caption>
+        Horario de clases
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Hora</th>
+          <th scope="col">Lunes</th>
+          <th scope="col">Martes</th>
+          <th scope="col">Miércoles</th>
+          <th scope="col">Jueves</th>
+          <th scope="col">Viernes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">9:00<br />-<br />10:00</th>
+          <td rowspan="2">HTML</td>
+          <td>CSS</td>
+          <td rowspan="2">HTML</td>
+          <td>CSS</td>
+          <td rowspan="2">Tutoría</td>
+        </tr>
+        <tr>
+          <th scope="row">10:00<br />-<br />11:00</th>
+          <td>JavaScript</td>
+          <td>JavaScript</td>
+        </tr>
+        <tr>
+          <th scope="row">11:00<br />-<br />11:30</th>
+          <td colspan="5">Recreo</td>
+        </tr>
+        <tr>
+          <th scope="row">11:30<br />-<br />13:30</th>
+          <td colspan="2">Proyecto</td>
+          <td>Git</td>
+          <td colspan="2">Proyecto</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
