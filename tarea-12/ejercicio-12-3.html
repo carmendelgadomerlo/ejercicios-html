@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rellena tu CV</title>
+    <meta name="description" content="Ejercicios de formularios avanzados." />
+  </head>
+  <body>
+    <h1>Rellena tu CV</h1>
+    <form action="" method="post">
+      <fieldset>
+        <legend>Datos personales</legend>
+        <p>
+          <label for="provincia">Provincia</label>
+          <select name="provincia" id="provincia">
+            <option value="">-selecciona-</option>
+            <option value="ALT">Alicante</option>
+            <option value="MD">Madrid</option>
+            <option value="SE">Sevilla</option>
+            <option value="VA">Valencia</option>
+          </select>
+        </p>
+        <fieldset>
+          <legend>Fecha de nacimiento</legend>
+          <label for="dia">Día</label>
+          <input
+            type="text"
+            inputmode="numeric"
+            pattern="[0-9]{1,2}"
+            name="dia"
+            id="dia"
+            maxlength="2"
+          />
+          <label for="mes">Mes</label>
+          <select name="mes" id="mes">
+            <option value="">-</option>
+            <option value="1">Enero</option>
+            <option value="2">Febrero</option>
+            <option value="3">Marzo</option>
+            <option value="4">Abril</option>
+            <option value="5">Mayo</option>
+            <option value="6">Junio</option>
+            <option value="7">Julio</option>
+            <option value="8">Agosto</option>
+            <option value="9">Septiembre</option>
+            <option value="10">Octubre</option>
+            <option value="11">Noviembre</option>
+            <option value="12">Diciembre</option>
+          </select>
+          <label for="year">Año</label>
+          <input
+            type="text"
+            inputmode="numeric"
+            id="year"
+            name="year"
+            size="4"
+          />
+        </fieldset>
+        <p>
+          <label for="intereses">Temas de interés</label>
+          <select name="intereses" id="intereses" size="5" multiple>
+            <option value="BD">Administración de bases de datos</option>
+            <option value="AP">Análisis y programación</option>
+            <option value="AR">Arquitectura</option>
+            <option value="C">Calidad</option>
+            <option value="BI">ERP, CRM, Business Intelligence</option>
+            <option value="MA">Maquetar</option>
+            <option value="FT">Frontend</option>
+            <option value="BK">Backend</option>
+            <option value="CEO">CEO</option>
+          </select>
+        </p>
+      </fieldset>
+      <p><input type="submit" value="Enviar" /></p>
+    </form>
+  </body>
+</html>

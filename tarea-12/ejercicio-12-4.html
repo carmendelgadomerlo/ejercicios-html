@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Información sobre el producto</title>
+    <meta name="description" content="Ejercicios de formularios avanzados." />
+  </head>
+  <body>
+    <h1>Información sobre el producto</h1>
+    <form action="" method="post">
+      <fieldset>
+        <legend>Datos básicos</legend>
+        <p>
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            name="nombre"
+            id="nombre"
+            required
+            maxlength="50"
+          />
+        </p>
+        <p>
+          <label for="descripcion">Descripción</label><br />
+          <textarea
+            name="descripcion"
+            id="descripcion"
+            rows="5"
+            cols="50"
+          ></textarea>
+        </p>
+        <p>
+          <label for="foto">Foto</label>
+          <input type="file" name="foto" id="foto" />
+        </p>
+        <p>
+          <input
+            type="checkbox"
+            id="contador_visitas"
+            name="contador_visitas"
+            value="si"
+          />
+          <label for="contador_visitas">Añadir contador de visitas</label>
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Datos económicos</legend>
+        <p>
+          <label for="precio">Precio</label>
+          <input
+            type="text"
+            inputmode="decimal"
+            name="precio"
+            id="precio"
+            size="4"
+          />€
+          <label for="impuestos">Impuestos</label>
+          <select name="impuestos" id="impuestos">
+            <option value="4">4%</option>
+            <option value="7">7%</option>
+            <option value="16">16%</option>
+            <option value="25">25%</option>
+          </select>
+        </p>
+        <fieldset>
+          <legend>Promoción</legend>
+          <p>
+            <input
+              type="radio"
+              name="promocion"
+              id="ninguno"
+              value="Ninguno"
+              checked
+            />
+            <label for="ninguno">Ninguno</label>
+          </p>
+          <p>
+            <input
+              type="radio"
+              name="promocion"
+              id="transporte_gratis"
+              value="Transporte"
+            />
+            <label for="transporte_gratis">Transporte gratuito</label>
+          </p>
+          <p>
+            <input
+              type="radio"
+              name="promocion"
+              id="descuento"
+              value="Descuento"
+            />
+            <label for="descuento">Descuento 5%</label>
+          </p>
+        </fieldset>
+      </fieldset>
+      <p><input type="submit" value="Enviar" /></p>
+    </form>
+  </body>
+</html>
